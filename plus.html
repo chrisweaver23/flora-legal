@@ -82,37 +82,19 @@
         <div class="kind">Lifetime</div>
         <div class="price">$399 <span class="note" style="font-size:14px">once</span></div>
         <p class="note">Flora Plus for good, on the phone you redeem it on.</p>
-        <a class="buy" href="https://buy.stripe.com/3cIfZif6KeEh3ZO3Hq8AE0g">Get lifetime access</a>
+        <p class="note"><strong>Web purchase paused.</strong> Subscribe inside the app for now.</p>
       </div>
       <div class="plan">
         <div class="kind">One year</div>
         <div class="price">$159.99 <span class="note" style="font-size:14px">for 12 months</span></div>
         <p class="note">Flora Plus for twelve months, paid once up front.</p>
-        <a class="buy" href="https://buy.stripe.com/00w7sM6Ae3ZD9k8a5O8AE0f">Get a year of access</a>
+        <p class="note"><strong>Web purchase paused.</strong> Subscribe inside the app for now.</p>
       </div>
     </div>
     <p class="foot" style="text-align:left;margin-top:6px">Buying here means you accept Flora's <a href="terms.html">Terms of Service</a>. Prices in US dollars; card, Apple Pay and Google Pay at checkout.</p>
 
-    <h2>How your code works</h2>
-    <ol class="steps">
-      <!-- DELIVERY IS NOT RETRIED. The mint and the send are one synchronous pass
-           in the webhook, so seconds is the normal case — but a send failure has
-           no retry, and three paths end with the code being sent by hand (no
-           email on the session, mail not configured, SMTP throw). "A few seconds"
-           was a promise the server does not keep on its bad day; this is the one
-           it does. -->
-      <li>Pay, and your code arrives by email, usually within a minute. It looks like <strong>FL-K7M2P9</strong>. If it has not landed in ten minutes, check spam, then email me.</li>
-      <li>Open Flora, tap <strong>“Have an access code?”</strong> at the bottom of the screen, and type it in.</li>
-      <!-- NOT "works on a fresh install". The install id lives in AsyncStorage,
-           which iOS deletes with the app. Once a code has been redeemed its row
-           holds that id, so a reinstalled app sends a NEW one and the server
-           answers 409 claimed — the app shows "already used elsewhere". The code
-           email's line means the FIRST redemption on a newly downloaded app,
-           which is true; sitting next to "one code, one phone" it read as
-           "reinstall freely", which is the opposite of true. The reinstall and
-           reset cases are handled in The details below, by hand, like a new phone. -->
-      <li>Plus turns on straight away. One code, one phone — so redeem it on the phone you actually use.</li>
-    </ol>
+    <h2>How it works right now</h2>
+    <p>Flora Plus is sold inside the app through the App Store while the website checkout is paused. Open Flora, finish the setup, and start the free trial on the subscription screen. Every plan is there.</p>
 
     <h2>The details</h2>
     <!-- Honest about the mechanism, because the mechanism is real: the
