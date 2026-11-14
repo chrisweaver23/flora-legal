@@ -31,7 +31,7 @@
   <div class="brand"><div class="leaf">🌿</div><b>Flora</b></div>
   <div class="card">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: October 7, 2026</div>
+    <div class="updated">Last updated: November 13, 2026</div>
 
     <p>Flora ("the app") is a gut-health food tracker. This policy explains what data Flora handles and where it goes. The short version: <strong>your data lives on your phone. A Flora account is optional. Without one, and unless you turn on the optional cloud backup described below, no Flora server stores your meals, scores, or profile; creating a Flora account turns cloud backup on, and you can turn it off at any time.</strong></p>
 
@@ -59,11 +59,16 @@
     <ul>
       <li><strong>OpenStreetMap Overpass.</strong> When you grant location permission, your approximate coordinates are sent to public OpenStreetMap "Overpass" servers to find restaurants and cafés around you — currently the instances operated by Kumi Systems (Austria) and overpass-api.de (Germany). Location is used only in the moment, never stored off your device, and you can use the app fully without granting it.</li>
       <li><strong>Yelp.</strong> When you open a restaurant's detail page, that place's name and coordinates are relayed <strong>through Flora's own server</strong> to Yelp to fetch its rating, review count, price level, hours and a photo. Flora's server holds the key and stores nothing; Yelp sees a place lookup, not who asked.</li>
+      <li><strong>Apple Maps.</strong> To show a local restaurant's logo, your phone asks Apple Maps for that restaurant's website, using the restaurant's name and its map location. This runs through Apple's maps service on your phone; Flora's server is not involved, and the request says nothing about you.</li>
     </ul>
     <h3>Images</h3>
     <ul>
       <li><strong>Photography (Pexels).</strong> Recipe and article images are fetched from the Pexels photo API using food keywords only — no personal data.</li>
-      <li><strong>Brand logos (Google).</strong> Restaurant logos are fetched from Google's public favicon service using the restaurant's web address only (like mcdonalds.com) — no personal data.</li>
+      <li><strong>Brand logos (Google).</strong> Logos for restaurant chains are built into the app. For a local restaurant, the logo is fetched from Google's public favicon service using the restaurant's web address only (like mcdonalds.com) — no personal data.</li>
+    </ul>
+    <h3>App updates</h3>
+    <ul>
+      <li><strong>Expo.</strong> When the app opens, it asks Expo's update service whether a newer version of Flora's code is available, and downloads it if so. The request carries the app version, your device's IP address and a random identifier the update system creates for this installation — never your name, account, meals, scores or health answers.</li>
     </ul>
     <h3>Flora's own server</h3>
     <ul>
